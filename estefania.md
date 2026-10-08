@@ -1,8 +1,6 @@
 \# Fichero de Estefanía
 
-
-
-\* Estoy estudiando Desarrollo de Aplicaciones Multiplataforma.
-
-\* Mi lenguaje favorito es Kotlin.
-
+Me encanta leer
+Ir a la playa
+Acampar
+Hacer rutas de montaña
